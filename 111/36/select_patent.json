@@ -1,0 +1,70 @@
+{
+  "pubchem_cid": 36,
+  "drug_name": "3-Isopropylmalic Acid",
+  "iupac_name": "3-Isopropylmalic Acid",
+  "query": "\"3-Isopropylmalic Acid\" AND (\"synthesis\" OR \"preparation\" OR \"making\" OR \"合成\" OR \"Process\")",
+  "original_results_count": 46,
+  "selected_results_count": 5,
+  "results": [
+    {
+      "publication_number": "KR101117022B1",
+      "title": " A microorganism having enhanced l-valine production and &lt;b&gt;process&lt;/b&gt; for preparing l &amp;hellip;",
+      "snippet": " A microorganism having enhanced L-valine production and &lt;b&gt;process&lt;/b&gt; for preparing L-valine using the same} The present invention relates to a microorganism having an improved production capacity of L-valine and a method for producing L-valine using the same. L-amino acids are used in human medicine, &amp;hellip;",
+      "priority_date": "2011-08-16",
+      "filing_date": "2011-08-16",
+      "grant_date": "2012-03-16",
+      "publication_date": "2012-03-16",
+      "inventor": "김혜원",
+      "assignee": "씨제이제일제당 (주)",
+      "pdf": "https://patentimages.storage.googleapis.com/f3/70/29/f5988dc3a9827e/KR101117022B1.pdf"
+    },
+    {
+      "publication_number": "CN117500934A",
+      "title": " &lt;b&gt;Synthesis&lt;/b&gt; and use method of beta-hydroxyisovalerate",
+      "snippet": " &lt;b&gt;Synthesis&lt;/b&gt; and use methods of β-hydroxyisovaleric acid priority statement This application claims the benefit of U.S. Provisional Application No. 63/171,418, filed on April 6, 2021, which is hereby incorporated by reference in its entirety. Technical field The present disclosure relates generally &amp;hellip;",
+      "priority_date": "2021-04-06",
+      "filing_date": "2022-04-06",
+      "grant_date": null,
+      "publication_date": "2024-02-02",
+      "inventor": "克里斯多佛·D·斯诺",
+      "assignee": "萨西亚公司",
+      "pdf": "https://patentimages.storage.googleapis.com/ac/0b/47/32d7ed5929fdfa/CN117500934A.pdf"
+    },
+    {
+      "publication_number": "CN110462049A",
+      "title": " Methods for the &lt;b&gt;preparation&lt;/b&gt; of elongated 2-keto acids and their C5-C10 &amp;hellip;",
+      "snippet": " Described are genetically modified LeuCD&amp;#39; enzyme complexes, methods of &lt;b&gt;making&lt;/b&gt; C7-C11 2 -keto acids using the genetically modified LeuCD &amp;#39; enzyme complexes, and microbial organisms comprising the modified LeuCD&amp;#39;s enzyme complexes. The genetically modified LeuCD&amp;#39; enzyme complexes disclosed in the &amp;hellip;",
+      "priority_date": "2016-09-30",
+      "filing_date": "2016-12-30",
+      "grant_date": null,
+      "publication_date": "2019-11-15",
+      "inventor": "P·桑格哈尼",
+      "assignee": "陶氏环球技术有限责任公司",
+      "pdf": "https://patentimages.storage.googleapis.com/ca/f0/c8/c28d2029818279/CN110462049A.pdf"
+    },
+    {
+      "publication_number": "KR20170073564A",
+      "title": " A microorganism having enhanced L-leucine production and &lt;b&gt;process&lt;/b&gt; for preparing &amp;hellip;",
+      "snippet": " In addition, the biosynthetic &lt;b&gt;process&lt;/b&gt; may be carried out by using acetohydroxy acid synthase, acetohydroxy acid isomeroreductase, dihydroxy acid dehydratase, isopropylmalonic acid synthase (isopropylmalic acid synthase, isopropylmalic acid dehydratase, isopropylmalic acid dehydrogenase, &amp;hellip;",
+      "priority_date": "2017-06-15",
+      "filing_date": "2017-06-15",
+      "grant_date": null,
+      "publication_date": "2017-06-28",
+      "inventor": "송병철",
+      "assignee": "씨제이제일제당 (주)",
+      "pdf": "https://patentimages.storage.googleapis.com/78/38/61/f78282238394b8/KR20170073564A.pdf"
+    },
+    {
+      "publication_number": "JPH0694441B2",
+      "title": "&amp;hellip;  -threo-2- (3,4-di-lower alkyloxy-α-hydroxybenzyl) alkyl isovalerate and &lt;b&gt;process&lt;/b&gt; &amp;hellip;",
+      "snippet": " ~ 9.00ppm (broad, 3H, -COOH × 2, -OH). [0030] INDUSTRIAL APPLICABILITY The production of DL-threo-3-isopropylmalic acid was far too powerless to obtain the target isomer in both the conventional biosynthesis and chemical &lt;b&gt;synthesis&lt;/b&gt;. The efficiency was low and it could not be industrialized at all.",
+      "priority_date": "1992-11-18",
+      "filing_date": "1992-11-18",
+      "grant_date": null,
+      "publication_date": "1994-11-24",
+      "inventor": "泰郎 大島",
+      "assignee": "和光純薬工業株式会社",
+      "pdf": null
+    }
+  ]
+}

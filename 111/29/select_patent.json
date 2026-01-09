@@ -1,0 +1,34 @@
+{
+  "pubchem_cid": 29,
+  "drug_name": "2-Amino-3-oxopropionic acid",
+  "iupac_name": "2-Amino-3-oxopropionic acid",
+  "query": "\"2-Amino-3-oxopropionic acid\" AND (\"synthesis\" OR \"preparation\" OR \"making\" OR \"合成\" OR \"Process\")",
+  "original_results_count": 34,
+  "selected_results_count": 2,
+  "results": [
+    {
+      "publication_number": "US20150010898A1",
+      "title": " Methods for &lt;b&gt;preparation&lt;/b&gt; of culture media",
+      "snippet": " Methods for &lt;b&gt;preparation&lt;/b&gt; of culture media and production of recombinant proteins described herein.",
+      "priority_date": "2011-10-28",
+      "filing_date": "2012-10-26",
+      "grant_date": null,
+      "publication_date": "2015-01-08",
+      "inventor": "Robin Ng",
+      "assignee": "Shire Human Genetic Therapies, Inc.",
+      "pdf": "https://patentimages.storage.googleapis.com/ca/24/14/4e8620dc1978d2/US20150010898A1.pdf"
+    },
+    {
+      "publication_number": "BR112013032193B1",
+      "title": " METHOD FOR PREPARING A COMPOSITION OF IDURONATE-2-SULFATASE",
+      "snippet": " [0064]A better understanding of the present invention can be obtained through the following examples that are presented to illustrate, but should not be interpreted as limiting the present invention. EXAMPLE 1: IDS &lt;b&gt;Preparation&lt;/b&gt; &amp;lt;1-1&amp;gt; Gene Acquisition [0065]Peripheral blood mononuclear cells (PBMC) &amp;hellip;",
+      "priority_date": "2011-06-24",
+      "filing_date": "2012-06-15",
+      "grant_date": null,
+      "publication_date": "2025-06-03",
+      "inventor": "Thong-Gyu JIN",
+      "assignee": "Green Cross Corporation",
+      "pdf": "https://patentimages.storage.googleapis.com/32/85/8e/442e9730f120f3/BR112013032193B1.pdf"
+    }
+  ]
+}
